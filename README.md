@@ -6,7 +6,7 @@
 [![AI](https://img.shields.io/badge/Vertex_AI-Gemini_2.5_Flash-8E75B2.svg)](https://cloud.google.com/vertex-ai)
 [![Compliance](https://img.shields.io/badge/HIPAA_Readiness-45_CFR_164.312-teal.svg)](docs/hipaa-control-map.md)
 
-An enterprise healthcare demonstration for **ClinEfficiency Pro LLC (Dr. Augusta Uwah)**, featuring automated **Observation vs. Inpatient utilization review**, **SMART on FHIR 2.0 app launch interoperability (Epic on FHIR sandbox integration)**, **Vertex AI medical necessity narrative synthesis**, and an **immutable append-only audit trail** with live FinOps token/cost tracking.
+An enterprise healthcare demonstration featuring automated **Observation vs. Inpatient utilization review**, **SMART on FHIR 2.0 app launch interoperability (Epic on FHIR sandbox integration)**, **Vertex AI medical necessity narrative synthesis**, and an **immutable append-only audit trail** with live FinOps token/cost tracking.
 
 ---
 
